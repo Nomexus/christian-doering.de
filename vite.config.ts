@@ -28,6 +28,9 @@ if (process.env.DDEV_PRIMARY_URL !== undefined) {
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [vue(), vueDevTools()],
+  build: {
+    copyPublicDir: false,
+  },
   server: server,
   resolve: {
     alias: {
